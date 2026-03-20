@@ -13,4 +13,5 @@ SistemaExpert.csproj: As configurações do meu projeto.
 📸 Evidência de Execução
 Print do terminal rodando o projeto
 
-<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/b223a047-4e9d-405d-a447-5368a94e6b7e" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/6f397cbb-6843-4240-bdff-b02780e22dfd" />
+
